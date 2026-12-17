@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "SmpwitherZ.aternos.me",
-    "port": 59670,
+    "ip": "Blizzardsmp.aternos.me",
+    "port": 33247,
     "version": "1.20.1",
     "try-creative": false
   },
