@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "ServerHosting",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Blizzardsmp.aternos.me",
-    "port": 33247,
+    "ip": "ThunderSmpS5.aternos.me",
+    "port": 45777,
     "version": "1.20.1",
     "try-creative": false
   },
